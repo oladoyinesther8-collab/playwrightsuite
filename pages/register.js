@@ -82,8 +82,9 @@ async expectFullNameError(text) {
     await expect(this.fullNameError).toHaveText(text);
 }
 async expectEmailError(text) {
+      await expect(this.emailError).toBeVisible({ timeout: 10000 });
      await expect(this.emailError).toHaveText(text);
-    await expect(this.emailError).toBeVisible({ timeout: 10000 });
+  
 }
 async expectCaptchaError(text) {
     await expect(this.captchaError).toBeVisible();
