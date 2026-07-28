@@ -35,7 +35,7 @@ jobs:
           WRONG_PASSWORD: ${{ secrets.WRONG_PASSWORD }}
           DUPLICATE_USERNAME: ${{ secrets.DUPLICATE_USERNAME }}
           DUPLICATE_EMAIL: ${{ secrets.DUPLICATE_EMAIL }}
-          SHORT_USERNAME: ${{ secrets.DUPLICATE_EMAIL }}
+          SHORT_USERNAME: ${{ secrets.SHORT_USERNAME }}
           SHORT_PASSWORD: ${{ secrets.SHORT_PASSWORD }}
           INVALID_EMAIL: ${{ secrets.INVALID_EMAIL }}
           WRONG_CAPTCHA: ${{ secrets.WRONG_CAPTCHA }}
